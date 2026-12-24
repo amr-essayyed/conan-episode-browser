@@ -21288,7 +21288,7 @@
     "originalBroadcast": "",
     "englishBroadcast": "",
     "plotElements": [],
-    "mangaSource": "V109 - F9~11 ~ V110 - F1  (1163-1166)",
+    "mangaSource": "V109 - F9~10 ~ V110 - F1~2  (1163-1166)",
     "hint": "",
     "type": "Manga Canon"
   },
@@ -21300,7 +21300,19 @@
     "originalBroadcast": "",
     "englishBroadcast": "",
     "plotElements": [],
-    "mangaSource": "V110 - F2~4  (1167-1169)",
+    "mangaSource": "V110 - F3~5  (1167-1169)",
+    "hint": "",
+    "type": "Manga Canon"
+  },
+  {
+    "season": 0,
+    "jpNumber": "",
+    "intNumber": "-",
+    "title": "Delivery Worker Kidnapping Case",
+    "originalBroadcast": "",
+    "englishBroadcast": "",
+    "plotElements": [],
+    "mangaSource": "V110 - F6~8  (1170-1172)",
     "hint": "",
     "type": "Manga Canon"
   }
